@@ -1,0 +1,8 @@
+{
+  "name": "Pak tok ",
+  "description": "Short-form vertical video feed with real-time likes, comments, and creator reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
